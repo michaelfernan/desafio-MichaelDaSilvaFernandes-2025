@@ -116,4 +116,73 @@ export { AbrigoAnimais as AbrigoAnimais };
 Se todos os passos forem seguidos corretamente, você terá um repositório como o da figura abaixo (lembrando que é permitido criar mais arquivos), onde `seuUsername` é o seu usuário do GitHub, que você informou no questionário da Gupy.
 
 ![Exemplo de repositório](estrutura-repositorio.png)
+
+
+## Testes Extras & Demo
+
+Além dos testes oficiais fornecidos no desafio (src/abrigo-animais.test.js), este repositório contém testes extras e um script de demonstração para facilitar a validação da solução.
+
+🔹 Testes Extras
+
+Arquivo: src/abrigo-animais.extra.test.js
+
+Esses testes adicionais foram criados para cobrir casos de borda e demonstrar robustez da implementação:
+
+Validações
+
+Animal inválido ou duplicado
+
+Brinquedo inválido ou duplicado
+
+Capacidade máxima: quando uma pessoa já adotou 3 animais, o próximo vai para o abrigo
+
+Conflito de adoção: se ambas as pessoas satisfazem a condição, o animal fica no abrigo
+
+Intercalação de brinquedos: favoritos podem estar separados por outros brinquedos
+
+Loco: exige brinquedos em ordem correta (SKATE,RATO)
+
+Robustez: entradas com espaços extras, listas vazias, etc.
+
+Rodar todos os testes (oficiais + extras):
+
+npm test
+
+
+Gerar relatório de cobertura:
+
+npm run coverage
+# abra coverage/lcov-report/index.html no navegador
+
+🔹 Demo
+
+Arquivo: demo.js
+
+Este script permite rodar exemplos sem Jest, apenas imprimindo entradas e saídas no console.
+
+Rodar o demo:
+
+npm run demo
+
+
+Exemplo de saída:
+
+--- Exemplo válido (Rex e Fofo) ---
+Entrada:
+Pessoa 1: RATO,BOLA
+Pessoa 2: RATO,NOVELO
+Ordem animais: Rex,Fofo
+Saída: {
+  "lista": [
+    "Fofo - abrigo",
+    "Rex - pessoa 1"
+  ]
+}
+
+✅ Importância
+
+Os testes extras mostram cuidado além do enunciado, cobrindo cenários que podem pegar implementações incompletas.
+
+O demo.js facilita para qualquer pessoa testar sem precisar rodar Jest, apenas com node demo.js.
+
 # desafio-MichaelDaSilvaFernandes-2025
